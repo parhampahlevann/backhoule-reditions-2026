@@ -33,7 +33,7 @@
 VERSION="v14"
 BINARY_URL_AMD64="https://github.com/user-attachments/files/36895521/backhaul_linux_amd64.tar.gz"
 BINARY_URL_ARM64="https://github.com/user-attachments/files/36895498/backhaul_linux_arm64.tar.gz"
-EXPECTED_VERSION="v0.7.2-enhanced"
+EXPECTED_VERSION="v0.7.2-enhanced2"
 
 INSTALL_DIR="${BACKHAUL_DIR:-/root/backhaul-core}"
 SYSTEMD_DIR="${BACKHAUL_SYSTEMD_DIR:-/etc/systemd/system}"
