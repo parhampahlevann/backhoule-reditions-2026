@@ -6,8 +6,8 @@
 #
 # v14 — custom binary URLs + all new protocols
 #   * Downloads and installs Backhaul directly from the custom release URLs:
-#       - amd64: https://github.com/user-attachments/files/36895521/backhaul_linux_amd64.tar.gz
-#       - arm64: https://github.com/user-attachments/files/36895498/backhaul_linux_arm64.tar.gz
+#       - amd64: https://github.com/user-attachments/files/36900858/backhaul_linux_amd64.tar.gz
+#       - arm64: https://github.com/user-attachments/files/36900846/backhaul_linux_arm64.tar.gz
 #     Auto-upgrades an older binary (e.g. stock v0.7.2) with safe backup/rollback.
 #   * Added all 6 new protocols (+ ws_framed & udp) to the installer, TOML writer,
 #     firewall (TCP + UDP), listener checks, IPv6 repair, status, and watchdog:
@@ -31,8 +31,8 @@
 # =====================================================================================
 
 VERSION="v14"
-BINARY_URL_AMD64="https://github.com/user-attachments/files/36895521/backhaul_linux_amd64.tar.gz"
-BINARY_URL_ARM64="https://github.com/user-attachments/files/36895498/backhaul_linux_arm64.tar.gz"
+BINARY_URL_AMD64="https://github.com/user-attachments/files/36900858/backhaul_linux_amd64.tar.gz"
+BINARY_URL_ARM64="https://github.com/user-attachments/files/36900846/backhaul_linux_arm64.tar.gz"
 EXPECTED_VERSION="v0.7.2-enhanced2"
 
 INSTALL_DIR="${BACKHAUL_DIR:-/root/backhaul-core}"
